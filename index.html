@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Janrater</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+      <div id="main1">
+        <div class="head">
+        <h1 id="head"></h1>
+        <i class="fa-solid fa-copy" id="copybtn"></i>
+        </div>
+        <div id="inp">
+        <input type="range" id="range" min="6" max="20" value="8">      
+        <p id="rangevalue">15</p>  
+        </div>
+        
+
+        <div id="checkbox">
+            <input type="checkbox" name="capLet" id="capLet">
+            <label for="capLet">UpperCase</label>
+            <br>
+             <input type="checkbox" name="smaLet" id="smaLet">
+            <label for="smaLet">LoverCase</label>
+            <br>
+            <input type="checkbox" name="number" id="number">
+            <label for="number">Number</label>
+            <br>
+            <input type="checkbox" name="symbol" id="symbol">
+            <label for="symbol">Symbol letter</label>
+            
+      </div>
+<button id="genpass">Generate Password</button>
+
+      
+      </div>
+    <script src="index.js"></script>
+</body>
+</html>
